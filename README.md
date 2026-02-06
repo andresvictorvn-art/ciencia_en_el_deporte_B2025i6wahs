@@ -1,1 +1,0 @@
-# ciencia_en_el_deporte_B2025i6wahs
